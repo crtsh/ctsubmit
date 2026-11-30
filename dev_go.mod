@@ -3,7 +3,7 @@ module github.com/crtsh/ctsubmit
 go 1.27.4
 
 require (
-	filippo.io/sunlight v0.10.3
+	filippo.io/sunlight v0.11.0
 	github.com/crtsh/ccadb_data v1.20261126.44611
 	github.com/crtsh/ctlint v0.0.0-20261127113225-94c5ac59712d
 	github.com/crtsh/ctloglists v1.20261127.113000
@@ -11,7 +11,7 @@ require (
 	github.com/google/certificate-transparency-go v1.4.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/viper v1.21.0
-	github.com/valyala/fasthttp v1.80.0
+	github.com/valyala/fasthttp v1.81.0
 	github.com/valyala/quicktemplate v1.8.0
 	go.uber.org/automaxprocs v1.6.0
 	go.uber.org/zap v1.28.0
