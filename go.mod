@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	filippo.io/sunlight v0.11.0
-	github.com/crtsh/ccadb_data v1.20261204.70607
+	github.com/crtsh/ccadb_data v1.20261204.234137
 	github.com/crtsh/ctlint v0.0.0-20261127113225-94c5ac59712d
 	github.com/crtsh/ctloglists v1.20261127.113000
 	github.com/goccy/go-json v0.12.0
@@ -21,7 +21,7 @@ require (
 
 require (
 	filippo.io/edwards25519 v1.2.0 // indirect
-	filippo.io/torchwood v0.10.1-0.20261024135344-1c05157b1fd2 // indirect
+	filippo.io/torchwood v0.11.0 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
@@ -50,7 +50,7 @@ require (
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
