@@ -4,8 +4,8 @@ go 1.27.4
 
 require (
 	filippo.io/sunlight v0.11.0
-	github.com/crtsh/ccadb_data v1.20261204.234137
-	github.com/crtsh/ctlint v0.0.0-20261127113225-94c5ac59712d
+	github.com/crtsh/ccadb_data v1.20261207.145308
+	github.com/crtsh/ctlint v0.0.0-20261207110708-a5ffdeacb1e6
 	github.com/crtsh/ctloglists v1.20261127.113000
 	github.com/goccy/go-json v0.12.0
 	github.com/google/certificate-transparency-go v1.4.0
