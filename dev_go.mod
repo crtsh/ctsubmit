@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	filippo.io/sunlight v0.11.0
 	github.com/crtsh/ccadb_data v1.20261210.235109
-	github.com/crtsh/ctlint v0.0.0-20261208095804-ee2162821d4a
+	github.com/crtsh/ctlint v0.0.0-20261211103000-86b36139bade
 	github.com/crtsh/ctloglists v1.20261127.113000
 	github.com/goccy/go-json v0.12.0
 	github.com/google/certificate-transparency-go v1.5.0
@@ -57,7 +57,7 @@ require (
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb // indirect
-	google.golang.org/grpc v1.85.1 // indirect
+	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 )
