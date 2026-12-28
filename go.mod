@@ -4,14 +4,14 @@ go 1.27.5
 
 require (
 	filippo.io/sunlight v0.12.0
-	github.com/crtsh/ccadb_data v1.20261222.185736
+	github.com/crtsh/ccadb_data v1.20261228.155455
 	github.com/crtsh/ctlint v0.0.0-20261221100715-29c6392d6552
 	github.com/crtsh/ctloglists v1.20261127.113000
 	github.com/goccy/go-json v0.12.0
 	github.com/google/certificate-transparency-go v1.5.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/viper v1.21.0
-	github.com/valyala/fasthttp v1.84.0
+	github.com/valyala/fasthttp v1.85.0
 	github.com/valyala/quicktemplate v1.8.0
 	go.uber.org/automaxprocs v1.6.0
 	go.uber.org/zap v1.28.0
