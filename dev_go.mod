@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	filippo.io/sunlight v0.12.0
 	github.com/crtsh/ccadb_data v1.20261229.75750
-	github.com/crtsh/ctlint v0.0.0-20261229093012-291433187da1
+	github.com/crtsh/ctlint v0.0.0-20270101223338-a2ed65b4b7a6
 	github.com/crtsh/ctloglists v1.20261229.161900
 	github.com/goccy/go-json v0.12.0
 	github.com/google/certificate-transparency-go v1.5.0
